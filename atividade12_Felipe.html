@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 12</title></head>
+<body>
+    <p>Cliques: <span id="contador">0</span></p>
+    <script>
+        let count = 0;
+        let el = document.getElementById('contador');
+
+        document.addEventListener('click', function() {
+            count++;
+            el.textContent = count;
+        });
+    </script>
+</body>
+</html>

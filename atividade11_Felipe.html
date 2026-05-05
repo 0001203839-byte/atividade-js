@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 11</title></head>
+<body>
+    <button id="fugitivo" style="position:absolute; top:50px; left:50px;">Me clica!</button>
+    <script>
+        let btn = document.getElementById('fugitivo');
+        btn.onmouseover = function() {
+            btn.style.top = Math.random() * 400 + 'px';
+            btn.style.left = Math.random() * 400 + 'px';
+        };
+    </script>
+</body>
+</html>

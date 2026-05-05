@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 34</title></head>
+<body>
+    <h1 id="count">10</h1>
+    <script>
+        let c = 10;
+        let timer = setInterval(() => {
+            c--;
+            document.getElementById('count').innerText = c;
+            if(c <= 0) clearInterval(timer);
+        }, 1000);
+    </script>
+</body>
+</html>

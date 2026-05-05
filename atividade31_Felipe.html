@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 31</title></head>
+<body>
+    <script>
+        let p = parseFloat(prompt("Peso (kg)"));
+        let a = parseFloat(prompt("Altura (m)"));
+        let imc = p / (a*a);
+        let res = "";
+        if(imc < 18.5) res = "Baixo";
+        else if(imc < 25) res = "Normal";
+        else res = "Sobrepeso";
+        alert("IMC: " + imc.toFixed(2) + " - " + res);
+    </script>
+</body>
+</html>

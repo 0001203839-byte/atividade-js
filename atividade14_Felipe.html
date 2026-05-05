@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 14</title></head>
+<body>
+    <button onclick="mudar()">Explodir Cores</button>
+    <script>
+        function mudar() {
+            let cores = ['red', 'blue', 'green', 'yellow', 'purple', 'orange'];
+            document.body.style.backgroundColor = cores[Math.floor(Math.random() * cores.length)];
+        }
+    </script>
+</body>
+</html>

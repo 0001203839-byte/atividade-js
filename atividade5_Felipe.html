@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 5</title></head>
+<body>
+    <h1>História Interativa</h1>
+    <script>
+        let escolha = confirm("Você encontrou uma caverna escura. Deseja entrar?");
+        if(escolha) {
+            let tesouro = confirm("Dentro da caverna há um baú brilhante. Abrir?");
+            if(tesouro) alert("Você ficou rico! Fim vitorioso.");
+            else alert("Você saiu da caverna em segurança, mas sem ouro. Fim neutro.");
+        } else {
+            alert("Você ficou em casa dormindo. Fim seguro.");
+        }
+    </script>
+</body>
+</html>

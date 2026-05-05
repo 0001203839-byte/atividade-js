@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 20</title></head>
+<body>
+    <div id="box" style="width:50px; height:50px; background:red; position:absolute; left:0"></div>
+    <script>
+        let pos = 0;
+        let dir = 1;
+        setInterval(() => {
+            pos += 5 * dir;
+            if(pos > 300 || pos < 0) dir *= -1;
+            document.getElementById('box').style.left = pos + 'px';
+        }, 50);
+    </script>
+</body>
+</html>

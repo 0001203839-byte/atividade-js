@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 33</title></head>
+<body>
+    <input type="number" id="num" oninput="tabuada()">
+    <div id="tab"></div>
+    <script>
+        function tabuada() {
+            let n = document.getElementById('num').value;
+            let h = "";
+            for(let i=1; i<=10; i++) h += n + " x " + i + " = " + (n*i) + "<br>";
+            document.getElementById('tab').innerHTML = h;
+        }
+    </script>
+</body>
+</html>

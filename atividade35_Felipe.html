@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 35</title></head>
+<body>
+    <p>A cor muda a cada 5 segundos!</p>
+    <script>
+        function corAleatoria() {
+            let hex = '#' + Math.floor(Math.random() * 0xffffff).toString(16).padStart(6, '0');
+            document.body.style.backgroundColor = hex;
+        }
+
+        setInterval(corAleatoria, 5000);
+    </script>
+</body>
+</html>

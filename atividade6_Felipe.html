@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Atividade 6</title>
+</head>
+<body>
+
+<button onclick="mudarCor()">Mudar Cor</button>
+
+<script>
+let cores = ['red','blue','green','yellow','purple','orange','pink','cyan','magenta',
+'lime','teal','lavender','brown','black','white','gray','gold','silver'];
+let indice = 0;
+
+function mudarCor() {
+    document.body.style.backgroundColor = cores[indice];
+    indice = (indice + 1) % cores.length;
+}
+</script>
+
+</body>
+</html>

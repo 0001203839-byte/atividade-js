@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 18</title></head>
+<body>
+    <p id="texto">Texto com fonte variável.</p>
+    <button onclick="mudarFonte()">Fonte Maluca</button>
+    <script>
+        function mudarFonte() {
+            let fontes = ['Arial', 'Courier New', 'Georgia', 'Impact', 'Comic Sans MS'];
+            document.getElementById('texto').style.fontFamily = fontes[Math.floor(Math.random() * fontes.length)];
+        }
+    </script>
+</body>
+</html>

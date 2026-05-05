@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 21</title></head>
+<body>
+    <h2>Formulário de Cadastro</h2>
+    <form>
+        <label>Nome: <input type="text" id="nome"></label><br><br>
+        <label>E-mail: <input type="email" id="email"></label><br><br>
+        <button type="button" onclick="validar()">Enviar</button>
+    </form>
+
+    <script>
+        function validar() {
+            let nome = document.getElementById('nome').value;
+            let email = document.getElementById('email').value;
+
+            if (nome === '' || email === '') {
+                alert('Por favor, preencha todos os campos!');
+            } else {
+                alert('Cadastro realizado com sucesso!\nNome: ' + nome + '\nE-mail: ' + email);
+            }
+        }
+    </script>
+</body>
+</html>

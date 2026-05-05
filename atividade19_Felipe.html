@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 19</title></head>
+<body onmousemove="sombra(event)">
+    <h1 id="texto">Sombra Dinâmica</h1>
+    <script>
+        function sombra(e) {
+            let x = e.clientX / 20;
+            let y = e.clientY / 20;
+            document.getElementById('texto').style.textShadow = `${x}px ${y}px 5px gray`;
+        }
+    </script>
+</body>
+</html>

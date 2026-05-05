@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 13</title></head>
+<body>
+    <div id="quadrado" onclick="diminuir()" style="width:200px; height:200px; background:red;"></div>
+    <script>
+        let size = 200;
+        function diminuir() {
+            size -= 20;
+            if(size <= 0) document.getElementById('quadrado').style.display='none';
+            document.getElementById('quadrado').style.width = size + 'px';
+            document.getElementById('quadrado').style.height = size + 'px';
+        }
+    </script>
+</body>
+</html>

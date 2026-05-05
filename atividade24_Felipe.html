@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="UTF-8"><title>Atividade 24</title></head>
+<body>
+    <input type="text" id="campo">
+    <button onclick="validar()">Enviar</button>
+    <script>
+        function validar() {
+            let c = document.getElementById('campo');
+            if(!c.value) c.style.borderColor = 'red';
+            else c.style.borderColor = 'initial';
+        }
+    </script>
+</body>
+</html>
